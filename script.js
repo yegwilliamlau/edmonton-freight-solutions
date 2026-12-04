@@ -27,7 +27,17 @@ function openMailto(e) {
     `Name: ${name}\nEmail: ${email}\n\nDetails:\n${msg}\n\n— Sent from the website`
   );
 
-  window.location.href = `mailto:hello@edmontonfreightsolutions.ca?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:info@edmontonfreightsolutions.ca?subject=${subject}&body=${body}`;
   return false;
 }
 window.openMailto = openMailto;
+
+// Fill prices and "Rates effective until" labels from prices.js (single source of truth)
+(function () {
+  const prices = window.EFS_PRICES;
+  if (!prices) return;
+  document.querySelectorAll("[data-price]").forEach((el) => {
+    const key = el.getAttribute("data-price");
+    if (prices[key]) el.textContent = prices[key];
+  });
+})();
