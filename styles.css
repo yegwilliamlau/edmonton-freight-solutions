@@ -454,3 +454,9 @@ input:focus, textarea:focus{outline:2px solid rgba(228,30,38,.25); border-color:
 .prose p:last-child{margin-bottom:0}
 .site-footer a[href*="google.com/maps"],
 .site-footer a[href*="instagram.com"]{font-weight:600}
+
+.price-gst{
+  display:inline-block;margin-left:8px;padding:3px 10px;border-radius:999px;
+  background:rgba(0,0,0,.06);color:var(--muted);font-size:14px;font-weight:700;
+  vertical-align:middle;
+}
