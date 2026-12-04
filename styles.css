@@ -425,7 +425,7 @@ input:focus, textarea:focus{outline:2px solid rgba(228,30,38,.25); border-color:
 }
 .quote-actions .btn{width:100%}
 
-/* Pricing block: pending William's approval (see HTML comments around #pricing) */
+/* Pricing block on /china-freight/ — values come from prices.js */
 .draft-pricing{background:rgba(232,242,245,.35)}
 .price-box{
   background:#fff;border:1px solid var(--border);border-radius:var(--radius);
@@ -448,3 +448,9 @@ input:focus, textarea:focus{outline:2px solid rgba(228,30,38,.25); border-color:
   display:inline-block;margin:8px 0 0;padding:4px 10px;border-radius:999px;
   background:rgba(228,30,38,.08);color:var(--text);font-size:13px;font-weight:700;
 }
+
+.prose{max-width:820px}
+.prose p{margin:0 0 14px;color:var(--muted);font-size:18px}
+.prose p:last-child{margin-bottom:0}
+.site-footer a[href*="google.com/maps"],
+.site-footer a[href*="instagram.com"]{font-weight:600}

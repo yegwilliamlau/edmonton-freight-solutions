@@ -36,7 +36,7 @@
     <script defer src="script.js"></script>
 
     <!-- LocalBusiness Schema (SEO) — repaired Dec 2026: the previous block was invalid JSON.
-         sameAs: add the public Google Business Profile URL once confirmed (TODO), plus EFS Instagram when live. -->
+         sameAs: Google Business Profile (canonical Maps URL) and Instagram. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -95,7 +95,16 @@
             }
           }
         ],
-        "sameAs": []
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.5832266,
+          "longitude": -113.4722628
+        },
+        "hasMap": "https://www.google.com/maps/place/Edmonton+Freight+Solutions/@53.5832266,-113.4722628,17z/data=!3m1!4b1!4m6!3m5!1s0x2c8c2471662a06e3:0x28c4d3c9a555ac4f!8m2!3d53.5832266!4d-113.4722628!16s%2Fg%2F11yyfx1qsd",
+        "sameAs": [
+          "https://www.google.com/maps/place/Edmonton+Freight+Solutions/@53.5832266,-113.4722628,17z/data=!3m1!4b1!4m6!3m5!1s0x2c8c2471662a06e3:0x28c4d3c9a555ac4f!8m2!3d53.5832266!4d-113.4722628!16s%2Fg%2F11yyfx1qsd",
+          "https://www.instagram.com/edmontonfreightsolutions/"
+        ]
       }
     </script>
   </head>
@@ -183,7 +192,7 @@
             <article class="card card-feature">
               <h3>Freight from China to Edmonton</h3>
               <p>
-                Import without a full container. Your suppliers deliver to our receiving warehouse in Yiwu, China, and we bring your goods by consolidated sea freight to our Edmonton warehouse.
+                Import without a full container — even one Taobao order is fine. Your suppliers deliver to our receiving warehouse in China, and we bring your goods by consolidated sea freight to our Edmonton warehouse.
               </p>
               <ul>
                 <li>Shared-container (LCL) shipping for smaller loads</li>
@@ -382,6 +391,8 @@
           <a href="/china-freight/">Freight from China</a>
           <a href="#services">Services</a>
           <a href="#contact">Contact</a>
+          <a href="https://www.google.com/maps/place/Edmonton+Freight+Solutions/@53.5832266,-113.4722628,17z/data=!3m1!4b1!4m6!3m5!1s0x2c8c2471662a06e3:0x28c4d3c9a555ac4f!8m2!3d53.5832266!4d-113.4722628!16s%2Fg%2F11yyfx1qsd">Find us on Google</a>
+          <a href="https://www.instagram.com/edmontonfreightsolutions/">Instagram</a>
           <span class="muted">© <span id="year"></span> Edmonton Freight Solutions</span>
         </div>
       </div>

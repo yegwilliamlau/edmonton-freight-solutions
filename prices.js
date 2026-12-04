@@ -7,8 +7,10 @@
    Monthly update: change the values below, save, commit. Nothing else.
    Steps: /workspace/efs/seo-aeo-audit/PRICE-UPDATE.md
 
-   NOTE: the pricing section on /china-freight/ is a DRAFT pending
-   William's approval to publish prices (see HTML comments around it).
+   The /china-freight/ pricing section is approved to publish
+   (William, Dec 4, 2026). C$450/CBM includes customs brokerage,
+   import duty and GST, and one week of Edmonton storage.
+   Local delivery and storage after the first week are extra.
    ===================================================================== */
 window.EFS_PRICES = {
   chinaFreightPerCbm: "C$450",        // consolidated sea freight, China -> EFS Edmonton warehouse
