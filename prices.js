@@ -10,7 +10,8 @@
    The /china-freight/ pricing section is approved to publish
    (William, Dec 4, 2026). C$450/CBM includes customs brokerage,
    import duty and GST, and one week of Edmonton storage.
-   Local delivery and storage after the first week are extra.
+   Local delivery, storage after the first week, optional wooden crating,
+   and optional freight insurance (losses only, not damage) are extra.
    ===================================================================== */
 window.EFS_PRICES = {
   chinaFreightPerCbm: "C$450",        // consolidated sea freight, China -> EFS Edmonton warehouse
