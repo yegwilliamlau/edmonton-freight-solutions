@@ -7,7 +7,7 @@
    Monthly update: change the values below, save, commit. Nothing else.
    Steps: /workspace/efs/seo-aeo-audit/PRICE-UPDATE.md
 
-   The /china-freight/ pricing section is approved to publish
+   The /services/china-freight/ pricing section is approved to publish
    (William, Dec 4, 2026). C$450/CBM includes customs brokerage,
    import duty, and one week of Edmonton storage. GST is charged on
    top of both the freight rate and optional wooden crating (plus GST).

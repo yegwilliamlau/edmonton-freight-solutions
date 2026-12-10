@@ -83,15 +83,16 @@
           }
         ],
         "makesOffer": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Warehousing and storage" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cross docking" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Container destuffing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Warehousing and storage", "url": "https://edmontonfreightsolutions.ca/services/warehousing-storage/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cross docking", "url": "https://edmontonfreightsolutions.ca/services/cross-docking/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Container destuffing", "url": "https://edmontonfreightsolutions.ca/services/container-services/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Value-add services", "url": "https://edmontonfreightsolutions.ca/services/value-add-services/" } },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
               "name": "Freight from China to Edmonton",
-              "url": "https://edmontonfreightsolutions.ca/china-freight/"
+              "url": "https://edmontonfreightsolutions.ca/services/china-freight/"
             }
           }
         ],
@@ -118,23 +119,23 @@
         <div class="container header-topbar-inner">
           <div class="header-contact-items">
             <a href="mailto:info@edmontonfreightsolutions.ca" class="header-contact-item">
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               info@edmontonfreightsolutions.ca
             </a>
             <a href="tel:+18254016474" class="header-contact-item">
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.18 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.18 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               825-401-6474
             </a>
             <span class="header-contact-item">
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               8546 126 Ave NW, Edmonton, AB
             </span>
           </div>
         </div>
       </div>
       <div class="container header-inner">
-        <a class="brand" href="#">
-          <img class="brand-logo" src="assets/logo.png" alt="Edmonton Freight Solutions logo" />
+        <a class="brand" href="/">
+          <img class="brand-logo" src="/assets/logo.png" alt="Edmonton Freight Solutions logo" />
         </a>
 
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
@@ -142,9 +143,18 @@
         </button>
 
         <nav class="site-nav" aria-label="Primary">
-          <a href="#services">Services</a>
-          <a href="/china-freight/">Freight from China</a>
-          <a href="#who">Who We Are</a>
+          <div class="nav-item has-sub">
+            <a href="/services/">Services</a>
+            <ul class="subnav">
+              <li><a href="/services/">All services</a></li>
+            <li><a href="/services/warehousing-storage/">Warehousing &amp; Storage</a></li>
+            <li><a href="/services/cross-docking/">Cross Docking</a></li>
+            <li><a href="/services/container-services/">Container Services</a></li>
+            <li><a href="/services/value-add-services/">Value-Add Services</a></li>
+            <li><a href="/services/china-freight/">Freight from China</a></li>
+            </ul>
+          </div>
+          <a href="/#who">Who We Are</a>
           <a href="#contact" class="btn btn-small">Get a quote</a>
         </nav>
       </div>
@@ -166,7 +176,7 @@
             <div class="cta-row">
               <a class="btn" href="#contact">Talk to us</a>
               <a class="btn btn-ghost" href="#services">See services</a>
-              <a class="btn btn-ghost" href="/china-freight/">Freight from China</a>
+              <a class="btn btn-ghost" href="/services/china-freight/">Freight from China</a>
             </div>
 
             <ul class="hero-bullets">
@@ -190,7 +200,7 @@
 
           <div class="cards">
             <article class="card">
-              <h3>Warehousing &amp; Storage</h3>
+              <h3><a href="/services/warehousing-storage/">Warehousing &amp; Storage</a></h3>
               <p>Flexible space for overflow, seasonal inventory, or steady long-term storage.</p>
               <ul>
                 <li>Affordable short and long-term options</li>
@@ -198,10 +208,11 @@
                 <li>Clear, straightforward communication</li>
                 <li>Clean, secure, heated modern warehouse</li>
               </ul>
+              <p class="card-link"><a href="/services/warehousing-storage/">Learn more<span class="sr-only"> about Warehousing &amp; Storage</span></a></p>
             </article>
 
             <article class="card">
-              <h3>Cross Docking</h3>
+              <h3><a href="/services/cross-docking/">Cross Docking</a></h3>
               <p>We handle inbound and outbound freight quickly and professionally.</p>
               <ul>
                 <li>Dock and ground level loading</li>
@@ -211,10 +222,11 @@
                 <li>Final mile and freight forwarding</li>
                 <li>Short and long term storage</li>
               </ul>
+              <p class="card-link"><a href="/services/cross-docking/">Learn more<span class="sr-only"> about Cross Docking</span></a></p>
             </article>
 
             <article class="card">
-              <h3>Container Services</h3>
+              <h3><a href="/services/container-services/">Container Services</a></h3>
               <p>Comprehensive services for importers of all sizes.</p>
               <ul>
                 <li>Drayage and destuffing</li>
@@ -222,10 +234,11 @@
                 <li>Labelling and inventory management</li>
                 <li>Final mile delivery</li>
               </ul>
+              <p class="card-link"><a href="/services/container-services/">Learn more<span class="sr-only"> about Container Services</span></a></p>
             </article>
 
             <article class="card">
-              <h3>Value-Add Services</h3>
+              <h3><a href="/services/value-add-services/">Value-Add Services</a></h3>
               <p>Extra help when you need it: repacks, labeling, kitting, and more.</p>
               <ul>
                 <li>Palletizing and wrapping</li>
@@ -233,6 +246,7 @@
                 <li>Kitting and prep work</li>
                 <li>Flexible capacity for busy periods</li>
               </ul>
+              <p class="card-link"><a href="/services/value-add-services/">Learn more<span class="sr-only"> about Value-Add Services</span></a></p>
             </article>
           </div>
 
@@ -240,10 +254,10 @@
             <div class="china-banner-copy">
               <p class="china-banner-eyebrow">Import consolidation</p>
               <h3>Freight from China to Edmonton</h3>
-              <p>Ship a shared container or a full container from China to our Edmonton warehouse. There's no minimum — you can send as little as one Taobao order. Your suppliers deliver to our receiving warehouse in China, we consolidate and ship by sea, and our team destuffs the container here in Edmonton.</p>
+              <p>Ship from China to our Edmonton warehouse by shared-container (LCL) consolidation. There's no minimum — you can send as little as one Taobao order. Your suppliers deliver to our receiving warehouse in China, we consolidate and ship by sea, and our team destuffs the container here in Edmonton.</p>
               <p>Once your goods are in our hands, everything always moves as soon as it can. Time in customs at both ends, including inspections, is out of our control.</p>
               <ul class="china-banner-points">
-                <li>Shared-container (LCL) or full-container shipping</li>
+                <li>Shared-container (LCL) shipping</li>
                 <li>No minimum — even one Taobao order is fine</li>
                 <li><span data-price="chinaFreightPerCbm">C$450</span> per CBM, <span data-price="plusGst">plus GST</span> — includes customs brokerage, import duty, and one week of storage in Edmonton</li>
                 <li>Containers leaving China every 2–4 weeks</li>
@@ -251,7 +265,7 @@
               <p class="china-banner-rates">Rates effective until <span data-price="ratesEffectiveUntil">December 31, 2026</span></p>
             </div>
             <div class="china-banner-cta">
-              <a class="btn" href="/china-freight/">See how it works</a>
+              <a class="btn" href="/services/china-freight/">See how it works</a>
             </div>
           </aside>
 
@@ -386,20 +400,36 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-left">
-          <img class="footer-logo" src="assets/logo.png" alt="Edmonton Freight Solutions" />
+          <img class="footer-logo" src="/assets/logo.png" alt="Edmonton Freight Solutions" />
           <p class="tiny muted">
             Freight handling, storage, and fulfillment in Treaty 6 Territory.
           </p>
         </div>
 
-        <div class="footer-right tiny">
-          <a href="/china-freight/">Freight from China</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
-          <a href="https://www.google.com/maps/place/Edmonton+Freight+Solutions/@53.5832266,-113.4722628,17z/data=!3m1!4b1!4m6!3m5!1s0x2c8c2471662a06e3:0x28c4d3c9a555ac4f!8m2!3d53.5832266!4d-113.4722628!16s%2Fg%2F11yyfx1qsd">Find us on Google</a>
-          <a href="https://www.instagram.com/edmontonfreightsolutions/">Instagram</a>
-          <span class="muted">© <span id="year"></span> Edmonton Freight Solutions</span>
-        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-col">
+            <p class="footer-heading">Services</p>
+            <ul>
+              <li><a href="/services/">All services</a></li>
+              <li><a href="/services/warehousing-storage/">Warehousing &amp; Storage</a></li>
+              <li><a href="/services/cross-docking/">Cross Docking</a></li>
+              <li><a href="/services/container-services/">Container Services</a></li>
+              <li><a href="/services/value-add-services/">Value-Add Services</a></li>
+              <li><a href="/services/china-freight/">Freight from China</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Company</p>
+            <ul>
+              <li><a href="/#who">Who we are</a></li>
+              <li><a href="/#contact">Contact</a></li>
+              <li><a href="https://www.google.com/maps/place/Edmonton+Freight+Solutions/@53.5832266,-113.4722628,17z/data=!3m1!4b1!4m6!3m5!1s0x2c8c2471662a06e3:0x28c4d3c9a555ac4f!8m2!3d53.5832266!4d-113.4722628!16s%2Fg%2F11yyfx1qsd">Find us on Google</a></li>
+              <li><a href="https://www.instagram.com/edmontonfreightsolutions/">Instagram</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <p class="footer-copy tiny muted">© <span id="year"></span> Edmonton Freight Solutions</p>
       </div>
     </footer>
   </body>
