@@ -44,7 +44,7 @@
         "@id": "https://edmontonfreightsolutions.ca/#business",
         "name": "Edmonton Freight Solutions",
         "legalName": "2773788 Alberta Inc.",
-        "description": "Locally owned warehousing, storage, cross-docking and container services in central Edmonton, with consolidated sea freight from China to our Edmonton warehouse.",
+        "description": "Locally owned warehousing, storage, cross-docking and container services in central Edmonton, with consolidated sea freight (LCL) from China to our Edmonton warehouse.",
         "url": "https://edmontonfreightsolutions.ca/",
         "logo": "https://edmontonfreightsolutions.ca/assets/logo.png",
         "image": "https://edmontonfreightsolutions.ca/assets/efs-warehouse.webp",
@@ -58,11 +58,26 @@
           "postalCode": "T5B 1G9",
           "addressCountry": "CA"
         },
-        "areaServed": "Edmonton, Alberta",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Edmonton"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          }
+        ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
             "opens": "08:00",
             "closes": "17:00"
           }
@@ -80,22 +95,118 @@
             "contactType": "toll free",
             "telephone": "+1-877-309-2127",
             "areaServed": "CA"
-          }
-        ],
-        "makesOffer": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Warehousing and storage", "url": "https://edmontonfreightsolutions.ca/services/warehousing-storage/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cross docking", "url": "https://edmontonfreightsolutions.ca/services/cross-docking/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Container destuffing", "url": "https://edmontonfreightsolutions.ca/services/container-services/" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Value-add services", "url": "https://edmontonfreightsolutions.ca/services/value-add-services/" } },
+          },
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Freight from China to Edmonton",
-              "url": "https://edmontonfreightsolutions.ca/services/china-freight/"
-            }
+            "@type": "ContactPoint",
+            "contactType": "China import inquiries",
+            "email": "william@edmontonfreightsolutions.ca",
+            "areaServed": "CA",
+            "availableLanguage": "English"
           }
         ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Edmonton Freight Solutions services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Warehousing and storage",
+                "url": "https://edmontonfreightsolutions.ca/services/warehousing-storage/",
+                "description": "Flexible short- and long-term storage in a clean, secure, heated warehouse in central Edmonton. No contracts.",
+                "provider": {
+                  "@id": "https://edmontonfreightsolutions.ca/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "Edmonton"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Cross docking",
+                "url": "https://edmontonfreightsolutions.ca/services/cross-docking/",
+                "description": "Inbound and outbound freight handling: pallet transfers, load consolidation and adjustments, loose freight, and final mile.",
+                "provider": {
+                  "@id": "https://edmontonfreightsolutions.ca/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "Edmonton"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Container services",
+                "url": "https://edmontonfreightsolutions.ca/services/container-services/",
+                "description": "Container destuffing, sorting, palletizing, labelling, inventory management and final mile delivery.",
+                "provider": {
+                  "@id": "https://edmontonfreightsolutions.ca/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "Edmonton"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Value-add services",
+                "url": "https://edmontonfreightsolutions.ca/services/value-add-services/",
+                "description": "Repacking, labelling, kitting, palletizing and wrapping.",
+                "provider": {
+                  "@id": "https://edmontonfreightsolutions.ca/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "Edmonton"
+                }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Freight from China to Edmonton (LCL)",
+                "url": "https://edmontonfreightsolutions.ca/services/china-freight/",
+                "description": "No-minimum shared-container (LCL) sea freight from China to Edmonton: C$450 per CBM plus GST (includes customs brokerage, import duty and one week of storage in Edmonton). Optional wooden crating C$80 per CBM. Containers have been leaving China every 2–4 weeks.",
+                "provider": {
+                  "@id": "https://edmontonfreightsolutions.ca/#business"
+                },
+                "areaServed": {
+                  "@type": "City",
+                  "name": "Edmonton"
+                },
+                "serviceType": "LCL sea freight and import consolidation, China to Edmonton",
+                "offers": {
+                  "@type": "Offer",
+                  "priceCurrency": "CAD",
+                  "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "price": 450,
+                    "priceCurrency": "CAD",
+                    "referenceQuantity": {
+                      "@type": "QuantitativeValue",
+                      "value": 1,
+                      "unitCode": "MTQ",
+                      "unitText": "CBM"
+                    }
+                  },
+                  "priceValidUntil": "2026-12-31"
+                }
+              }
+            }
+          ]
+        },
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": 53.5832266,
@@ -262,6 +373,7 @@
                 <li><span data-price="chinaFreightPerCbm">C$450</span> per CBM, <span data-price="plusGst">plus GST</span> — includes customs brokerage, import duty, and one week of storage in Edmonton</li>
                 <li>Containers leaving China every 2–4 weeks</li>
               </ul>
+              <p class="tiny muted">Buying for your business? <a href="/china-to-edmonton-freight/" class="inline-link">See how Edmonton businesses import direct from China →</a></p>
               <p class="china-banner-rates">Rates effective until <span data-price="ratesEffectiveUntil">December 31, 2026</span></p>
             </div>
             <div class="china-banner-cta">
