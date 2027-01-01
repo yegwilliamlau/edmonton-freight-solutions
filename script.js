@@ -32,7 +32,7 @@ function openMailto(e) {
 }
 window.openMailto = openMailto;
 
-// Fill prices and "Rates effective until" labels from prices.js (single source of truth)
+// Fill prices from prices.js (single source of truth)
 (function () {
   const prices = window.EFS_PRICES;
   if (!prices) return;
